@@ -1,2 +1,2 @@
 # obaemmanuel-portfolio
-My personal portfolio and digital projects. Visibility
+My personal portfolio and digital projects. 
